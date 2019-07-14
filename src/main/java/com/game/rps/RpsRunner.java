@@ -42,7 +42,7 @@ public class RpsRunner {
 
     private static void menu() {
         Scanner scanner = new Scanner(System.in);
-        System.out.println("Gra w kamien, papier, nozyce" +
+        System.out.println("Gra w rozbudowana wersje gry kamien, papier, nozyce" +
                 "\nPodaj swoje imie: ");
         username = scanner.nextLine();
         System.out.println("Podaj liczbe wygranych rund po ktorych nastepuje zwyciestwo: ");
@@ -68,7 +68,7 @@ public class RpsRunner {
     }
 
     private static void resultInformation() {
-        System.out.println("Zagrales: " + figureUser + " natomiast komputer: " + figureComputer);
+        System.out.println("Zagrales: " + figureUser + " \nKomputer: " + figureComputer);
         System.out.println("Obecny wynik rund jest nastepujacy: " +
                 "\n Komputer: " + winRoundsComputer + " " + username + ": " +winRoundsUser +
                 "\n**********************************************");
